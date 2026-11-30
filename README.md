@@ -1,6 +1,7 @@
 
 # uygulamalar
-aaaaaaaaaaaaaaaa nambir         aaaa osman tuuuuş <br/>
+aaaaaaaaaaaaaaaa nambir ulaş bana hemen safa 
+aaaa osman tuuuuş <br/>
 
 # ANNOUNCEMENT 
 
