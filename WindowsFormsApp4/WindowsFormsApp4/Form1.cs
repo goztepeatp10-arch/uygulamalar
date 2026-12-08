@@ -4,9 +4,11 @@ using System.ComponentModel;
 using System.Data;
 using System.Drawing;
 using System.Linq;
+using System.Reflection.Emit;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace WindowsFormsApp4
 {
@@ -17,32 +19,23 @@ namespace WindowsFormsApp4
             InitializeComponent();
         }
 
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
         private void button1_Click(object sender, EventArgs e)
         {
-            double siparisTutari = Convert.ToDouble(textBox1.Text);
-            string siparisTuru = (comboBox1.Text);
+            int sayi = int.Parse(textBox1.Text);
 
-            if (siparisTutari > 500 && comboBox1.Text == "standart teslimat")
+            if (sayi % 2 == 1)
             {
-                siparisTutari = 500;
-
+                label1.Text = "True";
             }
-            else if(siparisTutari >500 &&  comboBox1.Text =="hızlı teslimat")
+            else
             {
-                siparisTutari = siparisTutari + 50;
+                label1.Text = "False";
             }
-            if (siparisTutari < 500 && comboBox1.Text == "standart teslimat") 
-            {
-                siparisTutari = siparisTutari + 30;
-            }
-            else if(siparisTutari < 500 && comboBox1.Text == "hızlı teslimat")
-            {
-                siparisTutari = siparisTutari + 70;
-            }
-            label3.Text=siparisTutari.ToString();
-
         }
     }
 }
-
-

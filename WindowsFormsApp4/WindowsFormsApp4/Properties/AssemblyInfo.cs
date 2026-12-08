@@ -20,7 +20,7 @@ using System.Runtime.InteropServices;
 [assembly: ComVisible(false)]
 
 // Bu proje COM'un kullanımına sunulursa, aşağıdaki GUID tür kitaplığının kimliği içindir
-[assembly: Guid("2fb06599-ef9e-483d-a58e-660b8561a993")]
+[assembly: Guid("74dede1b-b99a-480d-8dbb-e9dbfd1e3a26")]
 
 // Bir derlemenin sürüm bilgileri aşağıdaki dört değerden oluşur:
 //
